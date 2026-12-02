@@ -1,0 +1,1 @@
+{"name": "DevOps Lab", "image": "mcr.microsoft.com/devcontainers/universal:2", "customizations": {"codespaces": {"repositories": {"devsedoc/git-operations-demo": {"permissions": {"contents": "write"}}, "devsedoc/web-helloworld-ci": {"permissions": {"contents": "write", "workflows": "write"}}}}}}
